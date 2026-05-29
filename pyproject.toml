@@ -1,0 +1,14 @@
+[project]
+name = "proces-img-data-for-dl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "ipython>=9.13.0",
+    "matplotlib>=3.10.9",
+    "matplotlib-inline>=0.2.2",
+    "opencv-python>=4.13.0.92",
+    "pexpect>=4.9.0",
+]
